@@ -150,6 +150,10 @@ public class Polynomial {
 	 */
 	public boolean isExtrema(double x) {
 		// TODO (Question 6): implement
+		Polynomial firstDerivation = this.getFirstDerivation();
+		Polynomial secondDerivation = firstDerivation.getFirstDerivation();
+		if (firstDerivation.computePolynomial(x) == 0 && secondDerivation.computePolynomial(x) != 0)
+			return true;
 		return false;
 	}
 }
