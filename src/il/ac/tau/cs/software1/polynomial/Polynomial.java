@@ -135,7 +135,12 @@ public class Polynomial {
 	 */
 	public Polynomial getFirstDerivation() {
 		// TODO (Question 5): implement
-		return null;
+		if(this.degree == 0)
+			return new Polynomial();
+		double[] derivationCoefficients = new double[this.degree];
+		for(int i=1; i<this.degree+1; i++)
+			derivationCoefficients[i-1] = this.coefficients[i]*i;
+		return new Polynomial(derivationCoefficients);
 	}
 
 	/*
