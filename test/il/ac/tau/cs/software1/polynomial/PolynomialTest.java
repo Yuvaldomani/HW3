@@ -62,7 +62,7 @@ class PolynomialTest {
 
         assertEquals(2.0, p.getCoefficient(1), EPSILON);
     }
-
+    
     // ------------------------------------------------------------ Question 2
 
     @Test
@@ -139,7 +139,7 @@ class PolynomialTest {
     }
 
     // ------------------------------------------------------------ Question 5
-
+    
     @Test
     void q5_getFirstDerivation() {
         Polynomial p4 = new Polynomial(new double[]{3.0, 6.0, 9.0}); // 3 + 6x + 9x^2
