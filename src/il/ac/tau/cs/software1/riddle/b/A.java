@@ -14,7 +14,7 @@ public class A {
 
 	public static void printA(B b) {
 		/* complete */
-		B new_b = new B(b,"");
+		new B(b,"");
 	}
 
 	public void printA2() {
