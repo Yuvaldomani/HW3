@@ -14,14 +14,17 @@ public class A {
 
 	public static void printA(B b) {
 		/* complete */
+		B new_b = new B(b,"");
 	}
 
 	public void printA2() {
-		/* complete */ 
+		/* complete */
+		B.foo(this.b);
 	}
 
 	public static void printA3(A a) {
 		/* complete */
+		a.b.methodB(a.b);
 	}
 	
 }
